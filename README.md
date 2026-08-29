@@ -226,5 +226,6 @@ This project is not affiliated with or endorsed by OpenAI.
 ## License
 
 Project code is released under the MIT License. Third-party dependencies remain under their own licenses; see `THIRD_PARTY_NOTICES.md`.
-#   s n a p g e n e - b a t c h - t o o l s  
- 
+#   s n a p g e n e - b a t c h - t o o l s 
+ 
+ 
