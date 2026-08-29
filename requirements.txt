@@ -1,0 +1,6 @@
+# Python >= 3.10
+# Primary tested API target: sgffp 0.22.1
+sgffp==0.22.1
+openpyxl>=3.1,<4
+biopython>=1.81,<2
+primer3-py==2.3.0

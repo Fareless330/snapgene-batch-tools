@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+conda-env/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Biological / experiment data
+*.dna
+*.ab1
+*.abi
+*.fa
+*.fasta
+*.fna
+*.fas
+*.fastq
+*.fq
+*.gb
+*.gbk
+
+# Reports / generated outputs
+*.xlsx
+*.xls
+*.csv
+*.tsv
+
+# Common runtime folders
+DNA_input/
+DNA_output/
+DNA_fixed/
+DNA_CDS/
+primer_output/
+renamed_DNA/
+translation_enabled_DNA/
+constructs/
+output/
+outputs/
